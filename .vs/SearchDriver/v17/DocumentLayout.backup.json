@@ -1,0 +1,243 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BCDF28E-2E14-4399-9303-8E15398209D6}|SearchDriver.Benchmarks\\SearchDriver.Benchmarks.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver.benchmarks\\driversearchbenchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BCDF28E-2E14-4399-9303-8E15398209D6}|SearchDriver.Benchmarks\\SearchDriver.Benchmarks.csproj|solutionrelative:searchdriver.benchmarks\\driversearchbenchmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BCDF28E-2E14-4399-9303-8E15398209D6}|SearchDriver.Benchmarks\\SearchDriver.Benchmarks.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver.benchmarks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BCDF28E-2E14-4399-9303-8E15398209D6}|SearchDriver.Benchmarks\\SearchDriver.Benchmarks.csproj|solutionrelative:searchdriver.benchmarks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0666DDE8-6071-4227-A41E-DCE321554382}|SearchDriver.Tests\\SearchDriver.Tests.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0666DDE8-6071-4227-A41E-DCE321554382}|SearchDriver.Tests\\SearchDriver.Tests.csproj|solutionrelative:searchdriver.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\algoritms\\priorityqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\algoritms\\priorityqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\searchdriver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\searchdriver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\algoritms\\kdtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\algoritms\\kdtree.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0666DDE8-6071-4227-A41E-DCE321554382}|SearchDriver.Tests\\SearchDriver.Tests.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver.tests\\searchdriver.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0666DDE8-6071-4227-A41E-DCE321554382}|SearchDriver.Tests\\SearchDriver.Tests.csproj|solutionrelative:searchdriver.tests\\searchdriver.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\services\\drivermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\services\\drivermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Tests\\obj\\Debug\\net8.0\\SearchDriver.Tests.GlobalUsings.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchDriver.Tests\\obj\\Debug\\net8.0\\SearchDriver.Tests.GlobalUsings.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\algoritms\\bruteforce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\algoritms\\bruteforce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|c:\\users\\\u043E\u043B\u044C\u0433\u0430\\desktop\\practic\\searchdriver\\searchdriver\\models\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7620FF53-2F69-4C5A-83E3-72FC02C1D210}|SearchDriver\\SearchDriver.csproj|solutionrelative:searchdriver\\models\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 244,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DriverSearchBenchmark.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Benchmarks\\DriverSearchBenchmark.cs",
+              "RelativeDocumentMoniker": "SearchDriver.Benchmarks\\DriverSearchBenchmark.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Benchmarks\\DriverSearchBenchmark.cs",
+              "RelativeToolTip": "SearchDriver.Benchmarks\\DriverSearchBenchmark.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T14:18:03.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchDriver.Tests.GlobalUsings.g.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Tests\\obj\\Debug\\net8.0\\SearchDriver.Tests.GlobalUsings.g.cs",
+              "RelativeDocumentMoniker": "SearchDriver.Tests\\obj\\Debug\\net8.0\\SearchDriver.Tests.GlobalUsings.g.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Tests\\obj\\Debug\\net8.0\\SearchDriver.Tests.GlobalUsings.g.cs",
+              "RelativeToolTip": "SearchDriver.Tests\\obj\\Debug\\net8.0\\SearchDriver.Tests.GlobalUsings.g.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T16:17:45.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SearchDriver.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Tests\\SearchDriver.Tests.csproj",
+              "RelativeDocumentMoniker": "SearchDriver.Tests\\SearchDriver.Tests.csproj",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Tests\\SearchDriver.Tests.csproj",
+              "RelativeToolTip": "SearchDriver.Tests\\SearchDriver.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T16:08:09.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KDTree.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Algoritms\\KDTree.cs",
+              "RelativeDocumentMoniker": "SearchDriver\\Algoritms\\KDTree.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Algoritms\\KDTree.cs",
+              "RelativeToolTip": "SearchDriver\\Algoritms\\KDTree.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:45:40.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PriorityQueue.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Algoritms\\PriorityQueue.cs",
+              "RelativeDocumentMoniker": "SearchDriver\\Algoritms\\PriorityQueue.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Algoritms\\PriorityQueue.cs",
+              "RelativeToolTip": "SearchDriver\\Algoritms\\PriorityQueue.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:38:21.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BruteForce.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Algoritms\\BruteForce.cs",
+              "RelativeDocumentMoniker": "SearchDriver\\Algoritms\\BruteForce.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Algoritms\\BruteForce.cs",
+              "RelativeToolTip": "SearchDriver\\Algoritms\\BruteForce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:30:23.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DriverManager.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Services\\DriverManager.cs",
+              "RelativeDocumentMoniker": "SearchDriver\\Services\\DriverManager.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Services\\DriverManager.cs",
+              "RelativeToolTip": "SearchDriver\\Services\\DriverManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:19:31.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SearchDriver.csproj",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\SearchDriver.csproj",
+              "RelativeDocumentMoniker": "SearchDriver\\SearchDriver.csproj",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\SearchDriver.csproj",
+              "RelativeToolTip": "SearchDriver\\SearchDriver.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T15:14:00.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Models\\Point.cs",
+              "RelativeDocumentMoniker": "SearchDriver\\Models\\Point.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Models\\Point.cs",
+              "RelativeToolTip": "SearchDriver\\Models\\Point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:09:05.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Models\\Driver.cs",
+              "RelativeDocumentMoniker": "SearchDriver\\Models\\Driver.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Models\\Driver.cs",
+              "RelativeToolTip": "SearchDriver\\Models\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T14:57:00.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Benchmarks\\Program.cs",
+              "RelativeDocumentMoniker": "SearchDriver.Benchmarks\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Benchmarks\\Program.cs",
+              "RelativeToolTip": "SearchDriver.Benchmarks\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:11:35.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "SearchDriver.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "SearchDriver.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:10:45.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Program.cs",
+              "RelativeDocumentMoniker": "SearchDriver\\Program.cs",
+              "ToolTip": "C:\\Users\\\u041E\u043B\u044C\u0433\u0430\\Desktop\\Practic\\SearchDriver\\SearchDriver\\Program.cs",
+              "RelativeToolTip": "SearchDriver\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T13:10:10.382Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

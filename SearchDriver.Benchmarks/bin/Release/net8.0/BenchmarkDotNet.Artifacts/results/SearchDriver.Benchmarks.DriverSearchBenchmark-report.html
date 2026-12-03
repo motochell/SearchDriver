@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>SearchDriver.Benchmarks.DriverSearchBenchmark-20261203-193142</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.15.8, Windows 11 (10.0.26200.9457/25H2/2025Update/HudsonValley2)
+11th Gen Intel Core i3-1115G4 3.00GHz, 1 CPU, 4 logical and 2 physical cores
+.NET SDK 9.0.308
+  [Host]     : .NET 8.0.22 (8.0.22, 8.0.2225.52707), X64 RyuJIT x86-64-v4 [AttachedDebugger]
+  DefaultJob : .NET 8.0.22 (8.0.22, 8.0.2225.52707), X64 RyuJIT x86-64-v4
+</code></pre>
+<pre><code></code></pre>
+
+<table>
+<thead><tr><th>Method </th><th>DriversCount</th><th>Mean  </th><th>Error</th><th>StdDev</th><th>Gen0</th><th>Gen1</th><th>Gen2</th><th>Allocated</th>
+</tr>
+</thead><tbody><tr><td>BruteForce</td><td>100</td><td>2.288 &mu;s</td><td>0.0299 &mu;s</td><td>0.0233 &mu;s</td><td>1.0643</td><td>-</td><td>-</td><td>3.27 KB</td>
+</tr><tr><td>PriorityQueue</td><td>100</td><td>2.558 &mu;s</td><td>0.0410 &mu;s</td><td>0.0342 &mu;s</td><td>0.4349</td><td>-</td><td>-</td><td>1.34 KB</td>
+</tr><tr><td>KDTreeSearch</td><td>100</td><td>26.379 &mu;s</td><td>0.2544 &mu;s</td><td>0.2124 &mu;s</td><td>22.4609</td><td>-</td><td>-</td><td>68.82 KB</td>
+</tr><tr><td>BruteForce</td><td>1000</td><td>36.884 &mu;s</td><td>0.5312 &mu;s</td><td>0.4709 &mu;s</td><td>9.0332</td><td>-</td><td>-</td><td>27.88 KB</td>
+</tr><tr><td>PriorityQueue</td><td>1000</td><td>24.574 &mu;s</td><td>0.4856 &mu;s</td><td>0.4305 &mu;s</td><td>0.4272</td><td>-</td><td>-</td><td>1.34 KB</td>
+</tr><tr><td>KDTreeSearch</td><td>1000</td><td>510.472 &mu;s</td><td>8.4341 &mu;s</td><td>10.6664 &mu;s</td><td>254.8828</td><td>-</td><td>-</td><td>780.91 KB</td>
+</tr><tr><td>BruteForce</td><td>10000</td><td>883.818 &mu;s</td><td>3.5148 &mu;s</td><td>2.7442 &mu;s</td><td>75.1953</td><td>21.4844</td><td>-</td><td>273.97 KB</td>
+</tr><tr><td>PriorityQueue</td><td>10000</td><td>249.259 &mu;s</td><td>4.0180 &mu;s</td><td>3.5619 &mu;s</td><td>-</td><td>-</td><td>-</td><td>1.34 KB</td>
+</tr><tr><td>KDTreeSearch</td><td>10000</td><td>9,142.481 &mu;s</td><td>175.2412 &mu;s</td><td>227.8631 &mu;s</td><td>1890.6250</td><td>859.3750</td><td>46.8750</td><td>8871.86 KB</td>
+</tr></tbody></table>
+</body>
+</html>

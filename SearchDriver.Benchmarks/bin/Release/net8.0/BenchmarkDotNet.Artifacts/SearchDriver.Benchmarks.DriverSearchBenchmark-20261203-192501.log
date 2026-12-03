@@ -1,0 +1,923 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 12 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet  restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1/" /p:OutDir="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0/" /p:OutputPath="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0/" /p:PublishDir="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\publish/" in C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1
+// command took 35.48 sec and exited with 0
+// start dotnet  build -c Release --no-restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1/" /p:OutDir="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0/" /p:OutputPath="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0/" /p:PublishDir="C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\publish/" --output "C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0/" in C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1
+// command took 12.95 sec and exited with 0
+// ***** Done, took 00:00:48 (48.77 sec)   *****
+// Found 12 benchmarks:
+//   DriverSearchBenchmark.BruteForce: DefaultJob [DriversCount=100]
+//   DriverSearchBenchmark.PriorityQueue: DefaultJob [DriversCount=100]
+//   DriverSearchBenchmark.KDTreeSearch: DefaultJob [DriversCount=100]
+//   DriverSearchBenchmark.BruteForce: DefaultJob [DriversCount=1000]
+//   DriverSearchBenchmark.PriorityQueue: DefaultJob [DriversCount=1000]
+//   DriverSearchBenchmark.KDTreeSearch: DefaultJob [DriversCount=1000]
+//   DriverSearchBenchmark.BruteForce: DefaultJob [DriversCount=10000]
+//   DriverSearchBenchmark.PriorityQueue: DefaultJob [DriversCount=10000]
+//   DriverSearchBenchmark.KDTreeSearch: DefaultJob [DriversCount=10000]
+//   DriverSearchBenchmark.BruteForce: DefaultJob [DriversCount=50000]
+//   DriverSearchBenchmark.PriorityQueue: DefaultJob [DriversCount=50000]
+//   DriverSearchBenchmark.KDTreeSearch: DefaultJob [DriversCount=50000]
+
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Высокая производительность)
+// **************************
+// Benchmark: DriverSearchBenchmark.BruteForce: DefaultJob [DriversCount=100]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet SearchDriver.Benchmarks-DefaultJob-1.dll --anonymousPipes 1368 1456 --benchmarkName "SearchDriver.Benchmarks.DriverSearchBenchmark.BruteForce(DriversCount: 100)" --job Default --benchmarkId 0 in C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 8.0.22 (8.0.22, 8.0.2225.52707), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 222900.00 ns, 222.9000 us/op
+WorkloadJitting  1: 1 op, 2079600.00 ns, 2.0796 ms/op
+
+OverheadJitting  2: 16 op, 689100.00 ns, 43.0688 us/op
+WorkloadJitting  2: 16 op, 851000.00 ns, 53.1875 us/op
+
+WorkloadPilot    1: 16 op, 149700.00 ns, 9.3563 us/op
+WorkloadPilot    2: 32 op, 299400.00 ns, 9.3563 us/op
+WorkloadPilot    3: 64 op, 617700.00 ns, 9.6516 us/op
+WorkloadPilot    4: 128 op, 1337600.00 ns, 10.4500 us/op
+WorkloadPilot    5: 256 op, 2427400.00 ns, 9.4820 us/op
+WorkloadPilot    6: 512 op, 4958000.00 ns, 9.6836 us/op
+WorkloadPilot    7: 1024 op, 10811200.00 ns, 10.5578 us/op
+WorkloadPilot    8: 2048 op, 19253400.00 ns, 9.4011 us/op
+WorkloadPilot    9: 4096 op, 35827300.00 ns, 8.7469 us/op
+WorkloadPilot   10: 8192 op, 73051800.00 ns, 8.9175 us/op
+WorkloadPilot   11: 16384 op, 89238200.00 ns, 5.4467 us/op
+WorkloadPilot   12: 32768 op, 120577400.00 ns, 3.6797 us/op
+WorkloadPilot   13: 65536 op, 206371000.00 ns, 3.1490 us/op
+WorkloadPilot   14: 131072 op, 412800900.00 ns, 3.1494 us/op
+WorkloadPilot   15: 262144 op, 694064000.00 ns, 2.6476 us/op
+
+OverheadWarmup   1: 262144 op, 1127900.00 ns, 4.3026 ns/op
+OverheadWarmup   2: 262144 op, 1157100.00 ns, 4.4140 ns/op
+OverheadWarmup   3: 262144 op, 1162800.00 ns, 4.4357 ns/op
+OverheadWarmup   4: 262144 op, 1156000.00 ns, 4.4098 ns/op
+OverheadWarmup   5: 262144 op, 1167000.00 ns, 4.4518 ns/op
+OverheadWarmup   6: 262144 op, 1123400.00 ns, 4.2854 ns/op
+
+OverheadActual   1: 262144 op, 1019700.00 ns, 3.8898 ns/op
+OverheadActual   2: 262144 op, 1107800.00 ns, 4.2259 ns/op
+OverheadActual   3: 262144 op, 1099500.00 ns, 4.1943 ns/op
+OverheadActual   4: 262144 op, 1128600.00 ns, 4.3053 ns/op
+OverheadActual   5: 262144 op, 1122100.00 ns, 4.2805 ns/op
+OverheadActual   6: 262144 op, 909300.00 ns, 3.4687 ns/op
+OverheadActual   7: 262144 op, 1139500.00 ns, 4.3468 ns/op
+OverheadActual   8: 262144 op, 981700.00 ns, 3.7449 ns/op
+OverheadActual   9: 262144 op, 879200.00 ns, 3.3539 ns/op
+OverheadActual  10: 262144 op, 1099700.00 ns, 4.1950 ns/op
+OverheadActual  11: 262144 op, 970900.00 ns, 3.7037 ns/op
+OverheadActual  12: 262144 op, 1064100.00 ns, 4.0592 ns/op
+OverheadActual  13: 262144 op, 1116000.00 ns, 4.2572 ns/op
+OverheadActual  14: 262144 op, 1118200.00 ns, 4.2656 ns/op
+OverheadActual  15: 262144 op, 1138300.00 ns, 4.3423 ns/op
+OverheadActual  16: 262144 op, 1102700.00 ns, 4.2065 ns/op
+OverheadActual  17: 262144 op, 1129100.00 ns, 4.3072 ns/op
+OverheadActual  18: 262144 op, 1133900.00 ns, 4.3255 ns/op
+OverheadActual  19: 262144 op, 1155700.00 ns, 4.4086 ns/op
+OverheadActual  20: 262144 op, 1138700.00 ns, 4.3438 ns/op
+
+WorkloadWarmup   1: 262144 op, 728251900.00 ns, 2.7781 us/op
+WorkloadWarmup   2: 262144 op, 656493600.00 ns, 2.5043 us/op
+WorkloadWarmup   3: 262144 op, 648184100.00 ns, 2.4726 us/op
+WorkloadWarmup   4: 262144 op, 698984800.00 ns, 2.6664 us/op
+WorkloadWarmup   5: 262144 op, 665273300.00 ns, 2.5378 us/op
+WorkloadWarmup   6: 262144 op, 637648200.00 ns, 2.4324 us/op
+WorkloadWarmup   7: 262144 op, 810131800.00 ns, 3.0904 us/op
+WorkloadWarmup   8: 262144 op, 843500900.00 ns, 3.2177 us/op
+WorkloadWarmup   9: 262144 op, 681388800.00 ns, 2.5993 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 262144 op, 621088900.00 ns, 2.3693 us/op
+WorkloadActual   2: 262144 op, 682546900.00 ns, 2.6037 us/op
+WorkloadActual   3: 262144 op, 626419800.00 ns, 2.3896 us/op
+WorkloadActual   4: 262144 op, 661977200.00 ns, 2.5252 us/op
+WorkloadActual   5: 262144 op, 675331100.00 ns, 2.5762 us/op
+WorkloadActual   6: 262144 op, 637759000.00 ns, 2.4329 us/op
+WorkloadActual   7: 262144 op, 681901700.00 ns, 2.6012 us/op
+WorkloadActual   8: 262144 op, 654410500.00 ns, 2.4964 us/op
+WorkloadActual   9: 262144 op, 712963500.00 ns, 2.7197 us/op
+WorkloadActual  10: 262144 op, 659103000.00 ns, 2.5143 us/op
+WorkloadActual  11: 262144 op, 652081900.00 ns, 2.4875 us/op
+WorkloadActual  12: 262144 op, 594168300.00 ns, 2.2666 us/op
+WorkloadActual  13: 262144 op, 608708000.00 ns, 2.3220 us/op
+WorkloadActual  14: 262144 op, 593770600.00 ns, 2.2651 us/op
+WorkloadActual  15: 262144 op, 598085300.00 ns, 2.2815 us/op
+WorkloadActual  16: 262144 op, 612348400.00 ns, 2.3359 us/op
+WorkloadActual  17: 262144 op, 587667500.00 ns, 2.2418 us/op
+WorkloadActual  18: 262144 op, 624405700.00 ns, 2.3819 us/op
+WorkloadActual  19: 262144 op, 603675300.00 ns, 2.3028 us/op
+WorkloadActual  20: 262144 op, 602282000.00 ns, 2.2975 us/op
+WorkloadActual  21: 262144 op, 635662100.00 ns, 2.4249 us/op
+WorkloadActual  22: 262144 op, 666102300.00 ns, 2.5410 us/op
+WorkloadActual  23: 262144 op, 660143000.00 ns, 2.5182 us/op
+WorkloadActual  24: 262144 op, 715824600.00 ns, 2.7307 us/op
+WorkloadActual  25: 262144 op, 680558800.00 ns, 2.5961 us/op
+WorkloadActual  26: 262144 op, 654953400.00 ns, 2.4984 us/op
+WorkloadActual  27: 262144 op, 722447100.00 ns, 2.7559 us/op
+WorkloadActual  28: 262144 op, 608449800.00 ns, 2.3211 us/op
+WorkloadActual  29: 262144 op, 625298100.00 ns, 2.3853 us/op
+WorkloadActual  30: 262144 op, 620978300.00 ns, 2.3688 us/op
+WorkloadActual  31: 262144 op, 646956100.00 ns, 2.4679 us/op
+WorkloadActual  32: 262144 op, 689738300.00 ns, 2.6311 us/op
+WorkloadActual  33: 262144 op, 720701700.00 ns, 2.7493 us/op
+WorkloadActual  34: 262144 op, 640167900.00 ns, 2.4420 us/op
+WorkloadActual  35: 262144 op, 698992100.00 ns, 2.6664 us/op
+WorkloadActual  36: 262144 op, 679816100.00 ns, 2.5933 us/op
+WorkloadActual  37: 262144 op, 700421600.00 ns, 2.6719 us/op
+WorkloadActual  38: 262144 op, 700381900.00 ns, 2.6717 us/op
+WorkloadActual  39: 262144 op, 756961000.00 ns, 2.8876 us/op
+WorkloadActual  40: 262144 op, 670319400.00 ns, 2.5571 us/op
+WorkloadActual  41: 262144 op, 728129600.00 ns, 2.7776 us/op
+WorkloadActual  42: 262144 op, 639637600.00 ns, 2.4400 us/op
+WorkloadActual  43: 262144 op, 589050100.00 ns, 2.2470 us/op
+WorkloadActual  44: 262144 op, 596354300.00 ns, 2.2749 us/op
+WorkloadActual  45: 262144 op, 588918500.00 ns, 2.2465 us/op
+WorkloadActual  46: 262144 op, 590289400.00 ns, 2.2518 us/op
+WorkloadActual  47: 262144 op, 593701800.00 ns, 2.2648 us/op
+WorkloadActual  48: 262144 op, 582705900.00 ns, 2.2228 us/op
+WorkloadActual  49: 262144 op, 620291200.00 ns, 2.3662 us/op
+WorkloadActual  50: 262144 op, 599090400.00 ns, 2.2853 us/op
+WorkloadActual  51: 262144 op, 596010600.00 ns, 2.2736 us/op
+WorkloadActual  52: 262144 op, 604412600.00 ns, 2.3057 us/op
+WorkloadActual  53: 262144 op, 587735700.00 ns, 2.2420 us/op
+WorkloadActual  54: 262144 op, 604494100.00 ns, 2.3060 us/op
+WorkloadActual  55: 262144 op, 583872400.00 ns, 2.2273 us/op
+WorkloadActual  56: 262144 op, 588359400.00 ns, 2.2444 us/op
+WorkloadActual  57: 262144 op, 645135800.00 ns, 2.4610 us/op
+WorkloadActual  58: 262144 op, 585624000.00 ns, 2.2340 us/op
+WorkloadActual  59: 262144 op, 600985400.00 ns, 2.2926 us/op
+WorkloadActual  60: 262144 op, 595743600.00 ns, 2.2726 us/op
+WorkloadActual  61: 262144 op, 592614300.00 ns, 2.2606 us/op
+WorkloadActual  62: 262144 op, 593895700.00 ns, 2.2655 us/op
+WorkloadActual  63: 262144 op, 587595000.00 ns, 2.2415 us/op
+WorkloadActual  64: 262144 op, 598295300.00 ns, 2.2823 us/op
+WorkloadActual  65: 262144 op, 591026300.00 ns, 2.2546 us/op
+WorkloadActual  66: 262144 op, 620974700.00 ns, 2.3688 us/op
+WorkloadActual  67: 262144 op, 584603200.00 ns, 2.2301 us/op
+WorkloadActual  68: 262144 op, 607944100.00 ns, 2.3191 us/op
+WorkloadActual  69: 262144 op, 592855000.00 ns, 2.2616 us/op
+WorkloadActual  70: 262144 op, 588820200.00 ns, 2.2462 us/op
+WorkloadActual  71: 262144 op, 594653000.00 ns, 2.2684 us/op
+WorkloadActual  72: 262144 op, 591704500.00 ns, 2.2572 us/op
+WorkloadActual  73: 262144 op, 592015900.00 ns, 2.2584 us/op
+WorkloadActual  74: 262144 op, 623291100.00 ns, 2.3777 us/op
+WorkloadActual  75: 262144 op, 612480500.00 ns, 2.3364 us/op
+WorkloadActual  76: 262144 op, 600706600.00 ns, 2.2915 us/op
+WorkloadActual  77: 262144 op, 591448800.00 ns, 2.2562 us/op
+WorkloadActual  78: 262144 op, 593933700.00 ns, 2.2657 us/op
+WorkloadActual  79: 262144 op, 595593300.00 ns, 2.2720 us/op
+WorkloadActual  80: 262144 op, 589823800.00 ns, 2.2500 us/op
+WorkloadActual  81: 262144 op, 589356800.00 ns, 2.2482 us/op
+WorkloadActual  82: 262144 op, 589140100.00 ns, 2.2474 us/op
+WorkloadActual  83: 262144 op, 628673500.00 ns, 2.3982 us/op
+WorkloadActual  84: 262144 op, 613750300.00 ns, 2.3413 us/op
+WorkloadActual  85: 262144 op, 604983600.00 ns, 2.3078 us/op
+WorkloadActual  86: 262144 op, 621391700.00 ns, 2.3704 us/op
+WorkloadActual  87: 262144 op, 631166200.00 ns, 2.4077 us/op
+WorkloadActual  88: 262144 op, 770184600.00 ns, 2.9380 us/op
+WorkloadActual  89: 262144 op, 661616700.00 ns, 2.5239 us/op
+WorkloadActual  90: 262144 op, 619477600.00 ns, 2.3631 us/op
+WorkloadActual  91: 262144 op, 641908600.00 ns, 2.4487 us/op
+WorkloadActual  92: 262144 op, 588717200.00 ns, 2.2458 us/op
+WorkloadActual  93: 262144 op, 682897200.00 ns, 2.6050 us/op
+WorkloadActual  94: 262144 op, 661912200.00 ns, 2.5250 us/op
+WorkloadActual  95: 262144 op, 630976900.00 ns, 2.4070 us/op
+WorkloadActual  96: 262144 op, 639650300.00 ns, 2.4401 us/op
+WorkloadActual  97: 262144 op, 766786000.00 ns, 2.9251 us/op
+WorkloadActual  98: 262144 op, 600139000.00 ns, 2.2893 us/op
+WorkloadActual  99: 262144 op, 650980300.00 ns, 2.4833 us/op
+WorkloadActual  100: 262144 op, 645799700.00 ns, 2.4635 us/op
+
+// AfterActualRun
+WorkloadResult   1: 262144 op, 619977000.00 ns, 2.3650 us/op
+WorkloadResult   2: 262144 op, 681435000.00 ns, 2.5995 us/op
+WorkloadResult   3: 262144 op, 625307900.00 ns, 2.3854 us/op
+WorkloadResult   4: 262144 op, 660865300.00 ns, 2.5210 us/op
+WorkloadResult   5: 262144 op, 674219200.00 ns, 2.5719 us/op
+WorkloadResult   6: 262144 op, 636647100.00 ns, 2.4286 us/op
+WorkloadResult   7: 262144 op, 680789800.00 ns, 2.5970 us/op
+WorkloadResult   8: 262144 op, 653298600.00 ns, 2.4921 us/op
+WorkloadResult   9: 262144 op, 711851600.00 ns, 2.7155 us/op
+WorkloadResult  10: 262144 op, 657991100.00 ns, 2.5100 us/op
+WorkloadResult  11: 262144 op, 650970000.00 ns, 2.4833 us/op
+WorkloadResult  12: 262144 op, 593056400.00 ns, 2.2623 us/op
+WorkloadResult  13: 262144 op, 607596100.00 ns, 2.3178 us/op
+WorkloadResult  14: 262144 op, 592658700.00 ns, 2.2608 us/op
+WorkloadResult  15: 262144 op, 596973400.00 ns, 2.2773 us/op
+WorkloadResult  16: 262144 op, 611236500.00 ns, 2.3317 us/op
+WorkloadResult  17: 262144 op, 586555600.00 ns, 2.2375 us/op
+WorkloadResult  18: 262144 op, 623293800.00 ns, 2.3777 us/op
+WorkloadResult  19: 262144 op, 602563400.00 ns, 2.2986 us/op
+WorkloadResult  20: 262144 op, 601170100.00 ns, 2.2933 us/op
+WorkloadResult  21: 262144 op, 634550200.00 ns, 2.4206 us/op
+WorkloadResult  22: 262144 op, 664990400.00 ns, 2.5367 us/op
+WorkloadResult  23: 262144 op, 659031100.00 ns, 2.5140 us/op
+WorkloadResult  24: 262144 op, 714712700.00 ns, 2.7264 us/op
+WorkloadResult  25: 262144 op, 679446900.00 ns, 2.5919 us/op
+WorkloadResult  26: 262144 op, 653841500.00 ns, 2.4942 us/op
+WorkloadResult  27: 262144 op, 721335200.00 ns, 2.7517 us/op
+WorkloadResult  28: 262144 op, 607337900.00 ns, 2.3168 us/op
+WorkloadResult  29: 262144 op, 624186200.00 ns, 2.3811 us/op
+WorkloadResult  30: 262144 op, 619866400.00 ns, 2.3646 us/op
+WorkloadResult  31: 262144 op, 645844200.00 ns, 2.4637 us/op
+WorkloadResult  32: 262144 op, 688626400.00 ns, 2.6269 us/op
+WorkloadResult  33: 262144 op, 719589800.00 ns, 2.7450 us/op
+WorkloadResult  34: 262144 op, 639056000.00 ns, 2.4378 us/op
+WorkloadResult  35: 262144 op, 697880200.00 ns, 2.6622 us/op
+WorkloadResult  36: 262144 op, 678704200.00 ns, 2.5891 us/op
+WorkloadResult  37: 262144 op, 699309700.00 ns, 2.6677 us/op
+WorkloadResult  38: 262144 op, 699270000.00 ns, 2.6675 us/op
+WorkloadResult  39: 262144 op, 669207500.00 ns, 2.5528 us/op
+WorkloadResult  40: 262144 op, 727017700.00 ns, 2.7734 us/op
+WorkloadResult  41: 262144 op, 638525700.00 ns, 2.4358 us/op
+WorkloadResult  42: 262144 op, 587938200.00 ns, 2.2428 us/op
+WorkloadResult  43: 262144 op, 595242400.00 ns, 2.2707 us/op
+WorkloadResult  44: 262144 op, 587806600.00 ns, 2.2423 us/op
+WorkloadResult  45: 262144 op, 589177500.00 ns, 2.2475 us/op
+WorkloadResult  46: 262144 op, 592589900.00 ns, 2.2606 us/op
+WorkloadResult  47: 262144 op, 581594000.00 ns, 2.2186 us/op
+WorkloadResult  48: 262144 op, 619179300.00 ns, 2.3620 us/op
+WorkloadResult  49: 262144 op, 597978500.00 ns, 2.2811 us/op
+WorkloadResult  50: 262144 op, 594898700.00 ns, 2.2694 us/op
+WorkloadResult  51: 262144 op, 603300700.00 ns, 2.3014 us/op
+WorkloadResult  52: 262144 op, 586623800.00 ns, 2.2378 us/op
+WorkloadResult  53: 262144 op, 603382200.00 ns, 2.3017 us/op
+WorkloadResult  54: 262144 op, 582760500.00 ns, 2.2231 us/op
+WorkloadResult  55: 262144 op, 587247500.00 ns, 2.2402 us/op
+WorkloadResult  56: 262144 op, 644023900.00 ns, 2.4568 us/op
+WorkloadResult  57: 262144 op, 584512100.00 ns, 2.2297 us/op
+WorkloadResult  58: 262144 op, 599873500.00 ns, 2.2883 us/op
+WorkloadResult  59: 262144 op, 594631700.00 ns, 2.2683 us/op
+WorkloadResult  60: 262144 op, 591502400.00 ns, 2.2564 us/op
+WorkloadResult  61: 262144 op, 592783800.00 ns, 2.2613 us/op
+WorkloadResult  62: 262144 op, 586483100.00 ns, 2.2373 us/op
+WorkloadResult  63: 262144 op, 597183400.00 ns, 2.2781 us/op
+WorkloadResult  64: 262144 op, 589914400.00 ns, 2.2503 us/op
+WorkloadResult  65: 262144 op, 619862800.00 ns, 2.3646 us/op
+WorkloadResult  66: 262144 op, 583491300.00 ns, 2.2258 us/op
+WorkloadResult  67: 262144 op, 606832200.00 ns, 2.3149 us/op
+WorkloadResult  68: 262144 op, 591743100.00 ns, 2.2573 us/op
+WorkloadResult  69: 262144 op, 587708300.00 ns, 2.2419 us/op
+WorkloadResult  70: 262144 op, 593541100.00 ns, 2.2642 us/op
+WorkloadResult  71: 262144 op, 590592600.00 ns, 2.2529 us/op
+WorkloadResult  72: 262144 op, 590904000.00 ns, 2.2541 us/op
+WorkloadResult  73: 262144 op, 622179200.00 ns, 2.3734 us/op
+WorkloadResult  74: 262144 op, 611368600.00 ns, 2.3322 us/op
+WorkloadResult  75: 262144 op, 599594700.00 ns, 2.2873 us/op
+WorkloadResult  76: 262144 op, 590336900.00 ns, 2.2520 us/op
+WorkloadResult  77: 262144 op, 592821800.00 ns, 2.2614 us/op
+WorkloadResult  78: 262144 op, 594481400.00 ns, 2.2678 us/op
+WorkloadResult  79: 262144 op, 588711900.00 ns, 2.2458 us/op
+WorkloadResult  80: 262144 op, 588244900.00 ns, 2.2440 us/op
+WorkloadResult  81: 262144 op, 588028200.00 ns, 2.2431 us/op
+WorkloadResult  82: 262144 op, 627561600.00 ns, 2.3940 us/op
+WorkloadResult  83: 262144 op, 612638400.00 ns, 2.3370 us/op
+WorkloadResult  84: 262144 op, 603871700.00 ns, 2.3036 us/op
+WorkloadResult  85: 262144 op, 620279800.00 ns, 2.3662 us/op
+WorkloadResult  86: 262144 op, 630054300.00 ns, 2.4035 us/op
+WorkloadResult  87: 262144 op, 660504800.00 ns, 2.5196 us/op
+WorkloadResult  88: 262144 op, 618365700.00 ns, 2.3589 us/op
+WorkloadResult  89: 262144 op, 640796700.00 ns, 2.4444 us/op
+WorkloadResult  90: 262144 op, 587605300.00 ns, 2.2415 us/op
+WorkloadResult  91: 262144 op, 681785300.00 ns, 2.6008 us/op
+WorkloadResult  92: 262144 op, 660800300.00 ns, 2.5208 us/op
+WorkloadResult  93: 262144 op, 629865000.00 ns, 2.4027 us/op
+WorkloadResult  94: 262144 op, 638538400.00 ns, 2.4358 us/op
+WorkloadResult  95: 262144 op, 599027100.00 ns, 2.2851 us/op
+WorkloadResult  96: 262144 op, 649868400.00 ns, 2.4791 us/op
+WorkloadResult  97: 262144 op, 644687800.00 ns, 2.4593 us/op
+// GC:  279 0 0 876609536 262144
+// Threading:  0 0 262144
+
+// AfterAll
+// Benchmark Process 9856 has exited with code 0.
+
+Mean = 2.387 μs, StdErr = 0.015 μs (0.63%), N = 97, StdDev = 0.149 μs
+Min = 2.219 μs, Q1 = 2.261 μs, Median = 2.337 μs, Q3 = 2.483 μs, Max = 2.773 μs
+IQR = 0.222 μs, LowerFence = 1.928 μs, UpperFence = 2.816 μs
+ConfidenceInterval = [2.335 μs; 2.438 μs] (CI 99.9%), Margin = 0.051 μs (2.15% of Mean)
+Skewness = 0.89, Kurtosis = 2.74, MValue = 2.84
+
+// ** Remained 11 (91,7 %) benchmark(s) to run. Estimated finish 2026-12-03 19:40 (0h 13m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Высокая производительность)
+// **************************
+// Benchmark: DriverSearchBenchmark.PriorityQueue: DefaultJob [DriversCount=100]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet SearchDriver.Benchmarks-DefaultJob-1.dll --anonymousPipes 1272 1452 --benchmarkName "SearchDriver.Benchmarks.DriverSearchBenchmark.PriorityQueue(DriversCount: 100)" --job Default --benchmarkId 1 in C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 8.0.22 (8.0.22, 8.0.2225.52707), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 1129300.00 ns, 1.1293 ms/op
+WorkloadJitting  1: 1 op, 5527500.00 ns, 5.5275 ms/op
+
+OverheadJitting  2: 16 op, 414300.00 ns, 25.8938 us/op
+WorkloadJitting  2: 16 op, 805500.00 ns, 50.3438 us/op
+
+WorkloadPilot    1: 16 op, 352500.00 ns, 22.0313 us/op
+WorkloadPilot    2: 32 op, 749000.00 ns, 23.4063 us/op
+WorkloadPilot    3: 64 op, 1592900.00 ns, 24.8891 us/op
+WorkloadPilot    4: 128 op, 3024500.00 ns, 23.6289 us/op
+WorkloadPilot    5: 256 op, 5526300.00 ns, 21.5871 us/op
+WorkloadPilot    6: 512 op, 10896500.00 ns, 21.2822 us/op
+WorkloadPilot    7: 1024 op, 26374600.00 ns, 25.7564 us/op
+WorkloadPilot    8: 2048 op, 51785200.00 ns, 25.2857 us/op
+WorkloadPilot    9: 4096 op, 112814600.00 ns, 27.5426 us/op
+WorkloadPilot   10: 8192 op, 56738400.00 ns, 6.9261 us/op
+WorkloadPilot   11: 16384 op, 43049500.00 ns, 2.6275 us/op
+WorkloadPilot   12: 32768 op, 88365200.00 ns, 2.6967 us/op
+WorkloadPilot   13: 65536 op, 174976100.00 ns, 2.6699 us/op
+WorkloadPilot   14: 131072 op, 351039300.00 ns, 2.6782 us/op
+WorkloadPilot   15: 262144 op, 684501500.00 ns, 2.6112 us/op
+
+OverheadWarmup   1: 262144 op, 874000.00 ns, 3.3340 ns/op
+OverheadWarmup   2: 262144 op, 871200.00 ns, 3.3234 ns/op
+OverheadWarmup   3: 262144 op, 873100.00 ns, 3.3306 ns/op
+OverheadWarmup   4: 262144 op, 870900.00 ns, 3.3222 ns/op
+OverheadWarmup   5: 262144 op, 872100.00 ns, 3.3268 ns/op
+OverheadWarmup   6: 262144 op, 874200.00 ns, 3.3348 ns/op
+OverheadWarmup   7: 262144 op, 873200.00 ns, 3.3310 ns/op
+
+OverheadActual   1: 262144 op, 854200.00 ns, 3.2585 ns/op
+OverheadActual   2: 262144 op, 875800.00 ns, 3.3409 ns/op
+OverheadActual   3: 262144 op, 854800.00 ns, 3.2608 ns/op
+OverheadActual   4: 262144 op, 871300.00 ns, 3.3237 ns/op
+OverheadActual   5: 262144 op, 863300.00 ns, 3.2932 ns/op
+OverheadActual   6: 262144 op, 870300.00 ns, 3.3199 ns/op
+OverheadActual   7: 262144 op, 871800.00 ns, 3.3257 ns/op
+OverheadActual   8: 262144 op, 871900.00 ns, 3.3260 ns/op
+OverheadActual   9: 262144 op, 880000.00 ns, 3.3569 ns/op
+OverheadActual  10: 262144 op, 868700.00 ns, 3.3138 ns/op
+OverheadActual  11: 262144 op, 868700.00 ns, 3.3138 ns/op
+OverheadActual  12: 262144 op, 868500.00 ns, 3.3131 ns/op
+OverheadActual  13: 262144 op, 869100.00 ns, 3.3154 ns/op
+OverheadActual  14: 262144 op, 920700.00 ns, 3.5122 ns/op
+OverheadActual  15: 262144 op, 1006700.00 ns, 3.8403 ns/op
+
+WorkloadWarmup   1: 262144 op, 694819800.00 ns, 2.6505 us/op
+WorkloadWarmup   2: 262144 op, 744611700.00 ns, 2.8405 us/op
+WorkloadWarmup   3: 262144 op, 689040500.00 ns, 2.6285 us/op
+WorkloadWarmup   4: 262144 op, 697137300.00 ns, 2.6594 us/op
+WorkloadWarmup   5: 262144 op, 697693200.00 ns, 2.6615 us/op
+WorkloadWarmup   6: 262144 op, 683907900.00 ns, 2.6089 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 262144 op, 676707000.00 ns, 2.5814 us/op
+WorkloadActual   2: 262144 op, 682385600.00 ns, 2.6031 us/op
+WorkloadActual   3: 262144 op, 687401500.00 ns, 2.6222 us/op
+WorkloadActual   4: 262144 op, 821946400.00 ns, 3.1355 us/op
+WorkloadActual   5: 262144 op, 699434300.00 ns, 2.6681 us/op
+WorkloadActual   6: 262144 op, 689626900.00 ns, 2.6307 us/op
+WorkloadActual   7: 262144 op, 685496300.00 ns, 2.6150 us/op
+WorkloadActual   8: 262144 op, 684156900.00 ns, 2.6099 us/op
+WorkloadActual   9: 262144 op, 682374800.00 ns, 2.6031 us/op
+WorkloadActual  10: 262144 op, 689247500.00 ns, 2.6293 us/op
+WorkloadActual  11: 262144 op, 729736800.00 ns, 2.7837 us/op
+WorkloadActual  12: 262144 op, 692847700.00 ns, 2.6430 us/op
+WorkloadActual  13: 262144 op, 680858800.00 ns, 2.5973 us/op
+WorkloadActual  14: 262144 op, 756074200.00 ns, 2.8842 us/op
+WorkloadActual  15: 262144 op, 783968600.00 ns, 2.9906 us/op
+WorkloadActual  16: 262144 op, 794769300.00 ns, 3.0318 us/op
+WorkloadActual  17: 262144 op, 766441500.00 ns, 2.9237 us/op
+WorkloadActual  18: 262144 op, 817178900.00 ns, 3.1173 us/op
+WorkloadActual  19: 262144 op, 745900200.00 ns, 2.8454 us/op
+WorkloadActual  20: 262144 op, 749791800.00 ns, 2.8602 us/op
+WorkloadActual  21: 262144 op, 820462500.00 ns, 3.1298 us/op
+WorkloadActual  22: 262144 op, 732646100.00 ns, 2.7948 us/op
+WorkloadActual  23: 262144 op, 673132600.00 ns, 2.5678 us/op
+WorkloadActual  24: 262144 op, 683819500.00 ns, 2.6086 us/op
+WorkloadActual  25: 262144 op, 717526000.00 ns, 2.7371 us/op
+WorkloadActual  26: 262144 op, 731331200.00 ns, 2.7898 us/op
+WorkloadActual  27: 262144 op, 679288100.00 ns, 2.5913 us/op
+WorkloadActual  28: 262144 op, 676957300.00 ns, 2.5824 us/op
+WorkloadActual  29: 262144 op, 703151500.00 ns, 2.6823 us/op
+WorkloadActual  30: 262144 op, 815148900.00 ns, 3.1095 us/op
+WorkloadActual  31: 262144 op, 762533700.00 ns, 2.9088 us/op
+WorkloadActual  32: 262144 op, 815192900.00 ns, 3.1097 us/op
+WorkloadActual  33: 262144 op, 819216100.00 ns, 3.1251 us/op
+WorkloadActual  34: 262144 op, 682714900.00 ns, 2.6044 us/op
+WorkloadActual  35: 262144 op, 710230600.00 ns, 2.7093 us/op
+WorkloadActual  36: 262144 op, 735728400.00 ns, 2.8066 us/op
+WorkloadActual  37: 262144 op, 681874400.00 ns, 2.6011 us/op
+WorkloadActual  38: 262144 op, 770347500.00 ns, 2.9386 us/op
+WorkloadActual  39: 262144 op, 819491400.00 ns, 3.1261 us/op
+WorkloadActual  40: 262144 op, 768670400.00 ns, 2.9322 us/op
+WorkloadActual  41: 262144 op, 669367600.00 ns, 2.5534 us/op
+WorkloadActual  42: 262144 op, 677818400.00 ns, 2.5857 us/op
+WorkloadActual  43: 262144 op, 703072400.00 ns, 2.6820 us/op
+WorkloadActual  44: 262144 op, 683866300.00 ns, 2.6087 us/op
+WorkloadActual  45: 262144 op, 699576100.00 ns, 2.6687 us/op
+WorkloadActual  46: 262144 op, 722599900.00 ns, 2.7565 us/op
+WorkloadActual  47: 262144 op, 677892800.00 ns, 2.5860 us/op
+WorkloadActual  48: 262144 op, 675037200.00 ns, 2.5751 us/op
+WorkloadActual  49: 262144 op, 672197900.00 ns, 2.5642 us/op
+WorkloadActual  50: 262144 op, 666684400.00 ns, 2.5432 us/op
+WorkloadActual  51: 262144 op, 666119000.00 ns, 2.5410 us/op
+WorkloadActual  52: 262144 op, 665925900.00 ns, 2.5403 us/op
+WorkloadActual  53: 262144 op, 709133200.00 ns, 2.7051 us/op
+WorkloadActual  54: 262144 op, 745235400.00 ns, 2.8428 us/op
+WorkloadActual  55: 262144 op, 715174700.00 ns, 2.7282 us/op
+WorkloadActual  56: 262144 op, 689305500.00 ns, 2.6295 us/op
+WorkloadActual  57: 262144 op, 659754300.00 ns, 2.5168 us/op
+WorkloadActual  58: 262144 op, 672294500.00 ns, 2.5646 us/op
+WorkloadActual  59: 262144 op, 664682800.00 ns, 2.5356 us/op
+WorkloadActual  60: 262144 op, 670972400.00 ns, 2.5596 us/op
+WorkloadActual  61: 262144 op, 765142400.00 ns, 2.9188 us/op
+WorkloadActual  62: 262144 op, 707754000.00 ns, 2.6999 us/op
+WorkloadActual  63: 262144 op, 703119200.00 ns, 2.6822 us/op
+WorkloadActual  64: 262144 op, 701903200.00 ns, 2.6775 us/op
+WorkloadActual  65: 262144 op, 707611400.00 ns, 2.6993 us/op
+WorkloadActual  66: 262144 op, 719513600.00 ns, 2.7447 us/op
+WorkloadActual  67: 262144 op, 705903100.00 ns, 2.6928 us/op
+WorkloadActual  68: 262144 op, 956210500.00 ns, 3.6477 us/op
+WorkloadActual  69: 262144 op, 684871700.00 ns, 2.6126 us/op
+WorkloadActual  70: 262144 op, 684495200.00 ns, 2.6111 us/op
+WorkloadActual  71: 262144 op, 671923900.00 ns, 2.5632 us/op
+WorkloadActual  72: 262144 op, 679472400.00 ns, 2.5920 us/op
+WorkloadActual  73: 262144 op, 691513300.00 ns, 2.6379 us/op
+WorkloadActual  74: 262144 op, 679233700.00 ns, 2.5911 us/op
+WorkloadActual  75: 262144 op, 755445400.00 ns, 2.8818 us/op
+WorkloadActual  76: 262144 op, 692286200.00 ns, 2.6409 us/op
+WorkloadActual  77: 262144 op, 666193100.00 ns, 2.5413 us/op
+WorkloadActual  78: 262144 op, 676058300.00 ns, 2.5790 us/op
+WorkloadActual  79: 262144 op, 673813600.00 ns, 2.5704 us/op
+WorkloadActual  80: 262144 op, 659614800.00 ns, 2.5162 us/op
+WorkloadActual  81: 262144 op, 676089400.00 ns, 2.5791 us/op
+WorkloadActual  82: 262144 op, 692598400.00 ns, 2.6421 us/op
+WorkloadActual  83: 262144 op, 746369900.00 ns, 2.8472 us/op
+WorkloadActual  84: 262144 op, 690510100.00 ns, 2.6341 us/op
+WorkloadActual  85: 262144 op, 679688400.00 ns, 2.5928 us/op
+WorkloadActual  86: 262144 op, 690662500.00 ns, 2.6347 us/op
+WorkloadActual  87: 262144 op, 717249000.00 ns, 2.7361 us/op
+
+// AfterActualRun
+WorkloadResult   1: 262144 op, 675836700.00 ns, 2.5781 us/op
+WorkloadResult   2: 262144 op, 681515300.00 ns, 2.5998 us/op
+WorkloadResult   3: 262144 op, 686531200.00 ns, 2.6189 us/op
+WorkloadResult   4: 262144 op, 698564000.00 ns, 2.6648 us/op
+WorkloadResult   5: 262144 op, 688756600.00 ns, 2.6274 us/op
+WorkloadResult   6: 262144 op, 684626000.00 ns, 2.6116 us/op
+WorkloadResult   7: 262144 op, 683286600.00 ns, 2.6065 us/op
+WorkloadResult   8: 262144 op, 681504500.00 ns, 2.5997 us/op
+WorkloadResult   9: 262144 op, 688377200.00 ns, 2.6260 us/op
+WorkloadResult  10: 262144 op, 728866500.00 ns, 2.7804 us/op
+WorkloadResult  11: 262144 op, 691977400.00 ns, 2.6397 us/op
+WorkloadResult  12: 262144 op, 679988500.00 ns, 2.5940 us/op
+WorkloadResult  13: 262144 op, 755203900.00 ns, 2.8809 us/op
+WorkloadResult  14: 262144 op, 783098300.00 ns, 2.9873 us/op
+WorkloadResult  15: 262144 op, 793899000.00 ns, 3.0285 us/op
+WorkloadResult  16: 262144 op, 765571200.00 ns, 2.9204 us/op
+WorkloadResult  17: 262144 op, 745029900.00 ns, 2.8421 us/op
+WorkloadResult  18: 262144 op, 748921500.00 ns, 2.8569 us/op
+WorkloadResult  19: 262144 op, 731775800.00 ns, 2.7915 us/op
+WorkloadResult  20: 262144 op, 672262300.00 ns, 2.5645 us/op
+WorkloadResult  21: 262144 op, 682949200.00 ns, 2.6052 us/op
+WorkloadResult  22: 262144 op, 716655700.00 ns, 2.7338 us/op
+WorkloadResult  23: 262144 op, 730460900.00 ns, 2.7865 us/op
+WorkloadResult  24: 262144 op, 678417800.00 ns, 2.5880 us/op
+WorkloadResult  25: 262144 op, 676087000.00 ns, 2.5791 us/op
+WorkloadResult  26: 262144 op, 702281200.00 ns, 2.6790 us/op
+WorkloadResult  27: 262144 op, 814278600.00 ns, 3.1062 us/op
+WorkloadResult  28: 262144 op, 761663400.00 ns, 2.9055 us/op
+WorkloadResult  29: 262144 op, 814322600.00 ns, 3.1064 us/op
+WorkloadResult  30: 262144 op, 681844600.00 ns, 2.6010 us/op
+WorkloadResult  31: 262144 op, 709360300.00 ns, 2.7060 us/op
+WorkloadResult  32: 262144 op, 734858100.00 ns, 2.8033 us/op
+WorkloadResult  33: 262144 op, 681004100.00 ns, 2.5978 us/op
+WorkloadResult  34: 262144 op, 769477200.00 ns, 2.9353 us/op
+WorkloadResult  35: 262144 op, 767800100.00 ns, 2.9289 us/op
+WorkloadResult  36: 262144 op, 668497300.00 ns, 2.5501 us/op
+WorkloadResult  37: 262144 op, 676948100.00 ns, 2.5824 us/op
+WorkloadResult  38: 262144 op, 702202100.00 ns, 2.6787 us/op
+WorkloadResult  39: 262144 op, 682996000.00 ns, 2.6054 us/op
+WorkloadResult  40: 262144 op, 698705800.00 ns, 2.6654 us/op
+WorkloadResult  41: 262144 op, 721729600.00 ns, 2.7532 us/op
+WorkloadResult  42: 262144 op, 677022500.00 ns, 2.5826 us/op
+WorkloadResult  43: 262144 op, 674166900.00 ns, 2.5717 us/op
+WorkloadResult  44: 262144 op, 671327600.00 ns, 2.5609 us/op
+WorkloadResult  45: 262144 op, 665814100.00 ns, 2.5399 us/op
+WorkloadResult  46: 262144 op, 665248700.00 ns, 2.5377 us/op
+WorkloadResult  47: 262144 op, 665055600.00 ns, 2.5370 us/op
+WorkloadResult  48: 262144 op, 708262900.00 ns, 2.7018 us/op
+WorkloadResult  49: 262144 op, 744365100.00 ns, 2.8395 us/op
+WorkloadResult  50: 262144 op, 714304400.00 ns, 2.7249 us/op
+WorkloadResult  51: 262144 op, 688435200.00 ns, 2.6262 us/op
+WorkloadResult  52: 262144 op, 658884000.00 ns, 2.5134 us/op
+WorkloadResult  53: 262144 op, 671424200.00 ns, 2.5613 us/op
+WorkloadResult  54: 262144 op, 663812500.00 ns, 2.5322 us/op
+WorkloadResult  55: 262144 op, 670102100.00 ns, 2.5562 us/op
+WorkloadResult  56: 262144 op, 764272100.00 ns, 2.9155 us/op
+WorkloadResult  57: 262144 op, 706883700.00 ns, 2.6965 us/op
+WorkloadResult  58: 262144 op, 702248900.00 ns, 2.6789 us/op
+WorkloadResult  59: 262144 op, 701032900.00 ns, 2.6742 us/op
+WorkloadResult  60: 262144 op, 706741100.00 ns, 2.6960 us/op
+WorkloadResult  61: 262144 op, 718643300.00 ns, 2.7414 us/op
+WorkloadResult  62: 262144 op, 705032800.00 ns, 2.6895 us/op
+WorkloadResult  63: 262144 op, 684001400.00 ns, 2.6093 us/op
+WorkloadResult  64: 262144 op, 683624900.00 ns, 2.6078 us/op
+WorkloadResult  65: 262144 op, 671053600.00 ns, 2.5599 us/op
+WorkloadResult  66: 262144 op, 678602100.00 ns, 2.5887 us/op
+WorkloadResult  67: 262144 op, 690643000.00 ns, 2.6346 us/op
+WorkloadResult  68: 262144 op, 678363400.00 ns, 2.5878 us/op
+WorkloadResult  69: 262144 op, 754575100.00 ns, 2.8785 us/op
+WorkloadResult  70: 262144 op, 691415900.00 ns, 2.6375 us/op
+WorkloadResult  71: 262144 op, 665322800.00 ns, 2.5380 us/op
+WorkloadResult  72: 262144 op, 675188000.00 ns, 2.5756 us/op
+WorkloadResult  73: 262144 op, 672943300.00 ns, 2.5671 us/op
+WorkloadResult  74: 262144 op, 658744500.00 ns, 2.5129 us/op
+WorkloadResult  75: 262144 op, 675219100.00 ns, 2.5758 us/op
+WorkloadResult  76: 262144 op, 691728100.00 ns, 2.6387 us/op
+WorkloadResult  77: 262144 op, 745499600.00 ns, 2.8439 us/op
+WorkloadResult  78: 262144 op, 689639800.00 ns, 2.6308 us/op
+WorkloadResult  79: 262144 op, 678818100.00 ns, 2.5895 us/op
+WorkloadResult  80: 262144 op, 689792200.00 ns, 2.6313 us/op
+WorkloadResult  81: 262144 op, 716378700.00 ns, 2.7328 us/op
+// GC:  114 0 0 358612992 262144
+// Threading:  0 0 262144
+
+// AfterAll
+// Benchmark Process 1140 has exited with code 0.
+
+Mean = 2.683 μs, StdErr = 0.016 μs (0.58%), N = 81, StdDev = 0.141 μs
+Min = 2.513 μs, Q1 = 2.583 μs, Median = 2.631 μs, Q3 = 2.741 μs, Max = 3.106 μs
+IQR = 0.159 μs, LowerFence = 2.344 μs, UpperFence = 2.980 μs
+ConfidenceInterval = [2.630 μs; 2.737 μs] (CI 99.9%), Margin = 0.053 μs (1.99% of Mean)
+Skewness = 1.2, Kurtosis = 3.69, MValue = 2
+
+// ** Remained 10 (83,3 %) benchmark(s) to run. Estimated finish 2026-12-03 19:40 (0h 11m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Высокая производительность)
+// **************************
+// Benchmark: DriverSearchBenchmark.KDTreeSearch: DefaultJob [DriversCount=100]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet SearchDriver.Benchmarks-DefaultJob-1.dll --anonymousPipes 1428 1240 --benchmarkName "SearchDriver.Benchmarks.DriverSearchBenchmark.KDTreeSearch(DriversCount: 100)" --job Default --benchmarkId 2 in C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 8.0.22 (8.0.22, 8.0.2225.52707), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 437200.00 ns, 437.2000 us/op
+WorkloadJitting  1: 1 op, 4686500.00 ns, 4.6865 ms/op
+
+OverheadJitting  2: 16 op, 418100.00 ns, 26.1313 us/op
+WorkloadJitting  2: 16 op, 1879000.00 ns, 117.4375 us/op
+
+WorkloadPilot    1: 16 op, 1823100.00 ns, 113.9438 us/op
+WorkloadPilot    2: 32 op, 2835400.00 ns, 88.6063 us/op
+WorkloadPilot    3: 64 op, 5294600.00 ns, 82.7281 us/op
+WorkloadPilot    4: 128 op, 10172800.00 ns, 79.4750 us/op
+WorkloadPilot    5: 256 op, 19739900.00 ns, 77.1090 us/op
+WorkloadPilot    6: 512 op, 39165700.00 ns, 76.4955 us/op
+WorkloadPilot    7: 1024 op, 75884600.00 ns, 74.1061 us/op
+WorkloadPilot    8: 2048 op, 117440700.00 ns, 57.3441 us/op
+WorkloadPilot    9: 4096 op, 130154200.00 ns, 31.7759 us/op
+WorkloadPilot   10: 8192 op, 306331100.00 ns, 37.3939 us/op
+WorkloadPilot   11: 16384 op, 440300600.00 ns, 26.8738 us/op
+WorkloadPilot   12: 32768 op, 890295100.00 ns, 27.1697 us/op
+
+OverheadWarmup   1: 32768 op, 135000.00 ns, 4.1199 ns/op
+OverheadWarmup   2: 32768 op, 110600.00 ns, 3.3752 ns/op
+OverheadWarmup   3: 32768 op, 110800.00 ns, 3.3813 ns/op
+OverheadWarmup   4: 32768 op, 158900.00 ns, 4.8492 ns/op
+OverheadWarmup   5: 32768 op, 110800.00 ns, 3.3813 ns/op
+OverheadWarmup   6: 32768 op, 126600.00 ns, 3.8635 ns/op
+OverheadWarmup   7: 32768 op, 110800.00 ns, 3.3813 ns/op
+
+OverheadActual   1: 32768 op, 107700.00 ns, 3.2867 ns/op
+OverheadActual   2: 32768 op, 108100.00 ns, 3.2990 ns/op
+OverheadActual   3: 32768 op, 107700.00 ns, 3.2867 ns/op
+OverheadActual   4: 32768 op, 110900.00 ns, 3.3844 ns/op
+OverheadActual   5: 32768 op, 110200.00 ns, 3.3630 ns/op
+OverheadActual   6: 32768 op, 110800.00 ns, 3.3813 ns/op
+OverheadActual   7: 32768 op, 110100.00 ns, 3.3600 ns/op
+OverheadActual   8: 32768 op, 110700.00 ns, 3.3783 ns/op
+OverheadActual   9: 32768 op, 110300.00 ns, 3.3661 ns/op
+OverheadActual  10: 32768 op, 110600.00 ns, 3.3752 ns/op
+OverheadActual  11: 32768 op, 110300.00 ns, 3.3661 ns/op
+OverheadActual  12: 32768 op, 110500.00 ns, 3.3722 ns/op
+OverheadActual  13: 32768 op, 110300.00 ns, 3.3661 ns/op
+OverheadActual  14: 32768 op, 110600.00 ns, 3.3752 ns/op
+OverheadActual  15: 32768 op, 110300.00 ns, 3.3661 ns/op
+
+WorkloadWarmup   1: 32768 op, 917811200.00 ns, 28.0094 us/op
+WorkloadWarmup   2: 32768 op, 871155900.00 ns, 26.5856 us/op
+WorkloadWarmup   3: 32768 op, 882014000.00 ns, 26.9169 us/op
+WorkloadWarmup   4: 32768 op, 895120100.00 ns, 27.3169 us/op
+WorkloadWarmup   5: 32768 op, 920671200.00 ns, 28.0967 us/op
+WorkloadWarmup   6: 32768 op, 887201600.00 ns, 27.0752 us/op
+WorkloadWarmup   7: 32768 op, 890799200.00 ns, 27.1850 us/op
+WorkloadWarmup   8: 32768 op, 886104300.00 ns, 27.0418 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 32768 op, 943970300.00 ns, 28.8077 us/op
+WorkloadActual   2: 32768 op, 1142927800.00 ns, 34.8794 us/op
+WorkloadActual   3: 32768 op, 973676800.00 ns, 29.7143 us/op
+WorkloadActual   4: 32768 op, 968189400.00 ns, 29.5468 us/op
+WorkloadActual   5: 32768 op, 1054697800.00 ns, 32.1868 us/op
+WorkloadActual   6: 32768 op, 1259776800.00 ns, 38.4453 us/op
+WorkloadActual   7: 32768 op, 1106688400.00 ns, 33.7734 us/op
+WorkloadActual   8: 32768 op, 1080408500.00 ns, 32.9715 us/op
+WorkloadActual   9: 32768 op, 1084272800.00 ns, 33.0894 us/op
+WorkloadActual  10: 32768 op, 971643100.00 ns, 29.6522 us/op
+WorkloadActual  11: 32768 op, 960530600.00 ns, 29.3131 us/op
+WorkloadActual  12: 32768 op, 1040814200.00 ns, 31.7631 us/op
+WorkloadActual  13: 32768 op, 1001302600.00 ns, 30.5573 us/op
+WorkloadActual  14: 32768 op, 966232200.00 ns, 29.4871 us/op
+WorkloadActual  15: 32768 op, 1050578300.00 ns, 32.0611 us/op
+WorkloadActual  16: 32768 op, 968921600.00 ns, 29.5691 us/op
+WorkloadActual  17: 32768 op, 994185000.00 ns, 30.3401 us/op
+WorkloadActual  18: 32768 op, 903024200.00 ns, 27.5581 us/op
+WorkloadActual  19: 32768 op, 919008000.00 ns, 28.0459 us/op
+WorkloadActual  20: 32768 op, 916278400.00 ns, 27.9626 us/op
+WorkloadActual  21: 32768 op, 925045700.00 ns, 28.2302 us/op
+WorkloadActual  22: 32768 op, 937597200.00 ns, 28.6132 us/op
+WorkloadActual  23: 32768 op, 940359500.00 ns, 28.6975 us/op
+WorkloadActual  24: 32768 op, 888094600.00 ns, 27.1025 us/op
+WorkloadActual  25: 32768 op, 890216400.00 ns, 27.1672 us/op
+WorkloadActual  26: 32768 op, 916739400.00 ns, 27.9767 us/op
+WorkloadActual  27: 32768 op, 949181000.00 ns, 28.9667 us/op
+WorkloadActual  28: 32768 op, 994336600.00 ns, 30.3447 us/op
+WorkloadActual  29: 32768 op, 932643600.00 ns, 28.4620 us/op
+WorkloadActual  30: 32768 op, 1121278300.00 ns, 34.2187 us/op
+WorkloadActual  31: 32768 op, 1082237300.00 ns, 33.0273 us/op
+WorkloadActual  32: 32768 op, 1033756400.00 ns, 31.5477 us/op
+WorkloadActual  33: 32768 op, 1173371500.00 ns, 35.8085 us/op
+WorkloadActual  34: 32768 op, 972683400.00 ns, 29.6839 us/op
+WorkloadActual  35: 32768 op, 983703600.00 ns, 30.0203 us/op
+WorkloadActual  36: 32768 op, 1022822300.00 ns, 31.2141 us/op
+WorkloadActual  37: 32768 op, 978564900.00 ns, 29.8634 us/op
+WorkloadActual  38: 32768 op, 1065992400.00 ns, 32.5315 us/op
+WorkloadActual  39: 32768 op, 1055669200.00 ns, 32.2165 us/op
+WorkloadActual  40: 32768 op, 1488333900.00 ns, 45.4203 us/op
+WorkloadActual  41: 32768 op, 1098175800.00 ns, 33.5137 us/op
+WorkloadActual  42: 32768 op, 954744800.00 ns, 29.1365 us/op
+WorkloadActual  43: 32768 op, 970149900.00 ns, 29.6066 us/op
+WorkloadActual  44: 32768 op, 897617100.00 ns, 27.3931 us/op
+WorkloadActual  45: 32768 op, 915046400.00 ns, 27.9250 us/op
+WorkloadActual  46: 32768 op, 971447900.00 ns, 29.6462 us/op
+WorkloadActual  47: 32768 op, 916325400.00 ns, 27.9640 us/op
+WorkloadActual  48: 32768 op, 1047825100.00 ns, 31.9771 us/op
+WorkloadActual  49: 32768 op, 1064768600.00 ns, 32.4942 us/op
+WorkloadActual  50: 32768 op, 905533000.00 ns, 27.6347 us/op
+WorkloadActual  51: 32768 op, 952906500.00 ns, 29.0804 us/op
+WorkloadActual  52: 32768 op, 895955400.00 ns, 27.3424 us/op
+WorkloadActual  53: 32768 op, 903854500.00 ns, 27.5835 us/op
+WorkloadActual  54: 32768 op, 958116100.00 ns, 29.2394 us/op
+WorkloadActual  55: 32768 op, 1033739300.00 ns, 31.5472 us/op
+WorkloadActual  56: 32768 op, 905546000.00 ns, 27.6351 us/op
+WorkloadActual  57: 32768 op, 978835200.00 ns, 29.8717 us/op
+WorkloadActual  58: 32768 op, 967542000.00 ns, 29.5270 us/op
+WorkloadActual  59: 32768 op, 966882000.00 ns, 29.5069 us/op
+WorkloadActual  60: 32768 op, 1101060800.00 ns, 33.6017 us/op
+WorkloadActual  61: 32768 op, 1205064000.00 ns, 36.7756 us/op
+WorkloadActual  62: 32768 op, 1009037000.00 ns, 30.7934 us/op
+WorkloadActual  63: 32768 op, 1266774500.00 ns, 38.6589 us/op
+WorkloadActual  64: 32768 op, 1244263900.00 ns, 37.9719 us/op
+WorkloadActual  65: 32768 op, 1178170300.00 ns, 35.9549 us/op
+WorkloadActual  66: 32768 op, 1365413100.00 ns, 41.6691 us/op
+WorkloadActual  67: 32768 op, 1032585600.00 ns, 31.5120 us/op
+WorkloadActual  68: 32768 op, 1145182200.00 ns, 34.9482 us/op
+WorkloadActual  69: 32768 op, 939414000.00 ns, 28.6686 us/op
+WorkloadActual  70: 32768 op, 970405400.00 ns, 29.6144 us/op
+WorkloadActual  71: 32768 op, 1012130200.00 ns, 30.8878 us/op
+WorkloadActual  72: 32768 op, 1151571000.00 ns, 35.1432 us/op
+WorkloadActual  73: 32768 op, 1179971600.00 ns, 36.0099 us/op
+WorkloadActual  74: 32768 op, 1153783500.00 ns, 35.2107 us/op
+WorkloadActual  75: 32768 op, 1077929600.00 ns, 32.8958 us/op
+WorkloadActual  76: 32768 op, 932906600.00 ns, 28.4701 us/op
+WorkloadActual  77: 32768 op, 998480200.00 ns, 30.4712 us/op
+WorkloadActual  78: 32768 op, 1146411600.00 ns, 34.9857 us/op
+WorkloadActual  79: 32768 op, 1268412700.00 ns, 38.7089 us/op
+WorkloadActual  80: 32768 op, 1153123200.00 ns, 35.1905 us/op
+WorkloadActual  81: 32768 op, 943079600.00 ns, 28.7805 us/op
+WorkloadActual  82: 32768 op, 993175000.00 ns, 30.3093 us/op
+WorkloadActual  83: 32768 op, 977629800.00 ns, 29.8349 us/op
+WorkloadActual  84: 32768 op, 982333300.00 ns, 29.9784 us/op
+WorkloadActual  85: 32768 op, 951804700.00 ns, 29.0468 us/op
+WorkloadActual  86: 32768 op, 869424500.00 ns, 26.5327 us/op
+WorkloadActual  87: 32768 op, 854475700.00 ns, 26.0765 us/op
+WorkloadActual  88: 32768 op, 940265000.00 ns, 28.6946 us/op
+WorkloadActual  89: 32768 op, 975046500.00 ns, 29.7561 us/op
+WorkloadActual  90: 32768 op, 918413200.00 ns, 28.0277 us/op
+WorkloadActual  91: 32768 op, 897949100.00 ns, 27.4032 us/op
+WorkloadActual  92: 32768 op, 902469800.00 ns, 27.5412 us/op
+WorkloadActual  93: 32768 op, 849476900.00 ns, 25.9240 us/op
+WorkloadActual  94: 32768 op, 1001889000.00 ns, 30.5752 us/op
+WorkloadActual  95: 32768 op, 872077900.00 ns, 26.6137 us/op
+WorkloadActual  96: 32768 op, 878626000.00 ns, 26.8135 us/op
+WorkloadActual  97: 32768 op, 854358700.00 ns, 26.0730 us/op
+WorkloadActual  98: 32768 op, 849075100.00 ns, 25.9117 us/op
+WorkloadActual  99: 32768 op, 879910400.00 ns, 26.8527 us/op
+WorkloadActual  100: 32768 op, 989839100.00 ns, 30.2075 us/op
+
+// AfterActualRun
+WorkloadResult   1: 32768 op, 943860000.00 ns, 28.8043 us/op
+WorkloadResult   2: 32768 op, 1142817500.00 ns, 34.8760 us/op
+WorkloadResult   3: 32768 op, 973566500.00 ns, 29.7109 us/op
+WorkloadResult   4: 32768 op, 968079100.00 ns, 29.5434 us/op
+WorkloadResult   5: 32768 op, 1054587500.00 ns, 32.1835 us/op
+WorkloadResult   6: 32768 op, 1259666500.00 ns, 38.4420 us/op
+WorkloadResult   7: 32768 op, 1106578100.00 ns, 33.7701 us/op
+WorkloadResult   8: 32768 op, 1080298200.00 ns, 32.9681 us/op
+WorkloadResult   9: 32768 op, 1084162500.00 ns, 33.0860 us/op
+WorkloadResult  10: 32768 op, 971532800.00 ns, 29.6488 us/op
+WorkloadResult  11: 32768 op, 960420300.00 ns, 29.3097 us/op
+WorkloadResult  12: 32768 op, 1040703900.00 ns, 31.7598 us/op
+WorkloadResult  13: 32768 op, 1001192300.00 ns, 30.5540 us/op
+WorkloadResult  14: 32768 op, 966121900.00 ns, 29.4837 us/op
+WorkloadResult  15: 32768 op, 1050468000.00 ns, 32.0577 us/op
+WorkloadResult  16: 32768 op, 968811300.00 ns, 29.5658 us/op
+WorkloadResult  17: 32768 op, 994074700.00 ns, 30.3368 us/op
+WorkloadResult  18: 32768 op, 902913900.00 ns, 27.5547 us/op
+WorkloadResult  19: 32768 op, 918897700.00 ns, 28.0425 us/op
+WorkloadResult  20: 32768 op, 916168100.00 ns, 27.9592 us/op
+WorkloadResult  21: 32768 op, 924935400.00 ns, 28.2268 us/op
+WorkloadResult  22: 32768 op, 937486900.00 ns, 28.6098 us/op
+WorkloadResult  23: 32768 op, 940249200.00 ns, 28.6941 us/op
+WorkloadResult  24: 32768 op, 887984300.00 ns, 27.0991 us/op
+WorkloadResult  25: 32768 op, 890106100.00 ns, 27.1639 us/op
+WorkloadResult  26: 32768 op, 916629100.00 ns, 27.9733 us/op
+WorkloadResult  27: 32768 op, 949070700.00 ns, 28.9633 us/op
+WorkloadResult  28: 32768 op, 994226300.00 ns, 30.3414 us/op
+WorkloadResult  29: 32768 op, 932533300.00 ns, 28.4587 us/op
+WorkloadResult  30: 32768 op, 1121168000.00 ns, 34.2153 us/op
+WorkloadResult  31: 32768 op, 1082127000.00 ns, 33.0239 us/op
+WorkloadResult  32: 32768 op, 1033646100.00 ns, 31.5444 us/op
+WorkloadResult  33: 32768 op, 1173261200.00 ns, 35.8051 us/op
+WorkloadResult  34: 32768 op, 972573100.00 ns, 29.6806 us/op
+WorkloadResult  35: 32768 op, 983593300.00 ns, 30.0169 us/op
+WorkloadResult  36: 32768 op, 1022712000.00 ns, 31.2107 us/op
+WorkloadResult  37: 32768 op, 978454600.00 ns, 29.8601 us/op
+WorkloadResult  38: 32768 op, 1065882100.00 ns, 32.5281 us/op
+WorkloadResult  39: 32768 op, 1055558900.00 ns, 32.2131 us/op
+WorkloadResult  40: 32768 op, 1098065500.00 ns, 33.5103 us/op
+WorkloadResult  41: 32768 op, 954634500.00 ns, 29.1331 us/op
+WorkloadResult  42: 32768 op, 970039600.00 ns, 29.6033 us/op
+WorkloadResult  43: 32768 op, 897506800.00 ns, 27.3897 us/op
+WorkloadResult  44: 32768 op, 914936100.00 ns, 27.9216 us/op
+WorkloadResult  45: 32768 op, 971337600.00 ns, 29.6429 us/op
+WorkloadResult  46: 32768 op, 916215100.00 ns, 27.9607 us/op
+WorkloadResult  47: 32768 op, 1047714800.00 ns, 31.9737 us/op
+WorkloadResult  48: 32768 op, 1064658300.00 ns, 32.4908 us/op
+WorkloadResult  49: 32768 op, 905422700.00 ns, 27.6313 us/op
+WorkloadResult  50: 32768 op, 952796200.00 ns, 29.0770 us/op
+WorkloadResult  51: 32768 op, 895845100.00 ns, 27.3390 us/op
+WorkloadResult  52: 32768 op, 903744200.00 ns, 27.5801 us/op
+WorkloadResult  53: 32768 op, 958005800.00 ns, 29.2360 us/op
+WorkloadResult  54: 32768 op, 1033629000.00 ns, 31.5439 us/op
+WorkloadResult  55: 32768 op, 905435700.00 ns, 27.6317 us/op
+WorkloadResult  56: 32768 op, 978724900.00 ns, 29.8683 us/op
+WorkloadResult  57: 32768 op, 967431700.00 ns, 29.5237 us/op
+WorkloadResult  58: 32768 op, 966771700.00 ns, 29.5035 us/op
+WorkloadResult  59: 32768 op, 1100950500.00 ns, 33.5983 us/op
+WorkloadResult  60: 32768 op, 1204953700.00 ns, 36.7723 us/op
+WorkloadResult  61: 32768 op, 1008926700.00 ns, 30.7900 us/op
+WorkloadResult  62: 32768 op, 1244153600.00 ns, 37.9686 us/op
+WorkloadResult  63: 32768 op, 1178060000.00 ns, 35.9515 us/op
+WorkloadResult  64: 32768 op, 1032475300.00 ns, 31.5086 us/op
+WorkloadResult  65: 32768 op, 1145071900.00 ns, 34.9448 us/op
+WorkloadResult  66: 32768 op, 939303700.00 ns, 28.6653 us/op
+WorkloadResult  67: 32768 op, 970295100.00 ns, 29.6111 us/op
+WorkloadResult  68: 32768 op, 1012019900.00 ns, 30.8844 us/op
+WorkloadResult  69: 32768 op, 1151460700.00 ns, 35.1398 us/op
+WorkloadResult  70: 32768 op, 1179861300.00 ns, 36.0065 us/op
+WorkloadResult  71: 32768 op, 1153673200.00 ns, 35.2073 us/op
+WorkloadResult  72: 32768 op, 1077819300.00 ns, 32.8924 us/op
+WorkloadResult  73: 32768 op, 932796300.00 ns, 28.4667 us/op
+WorkloadResult  74: 32768 op, 998369900.00 ns, 30.4678 us/op
+WorkloadResult  75: 32768 op, 1146301300.00 ns, 34.9823 us/op
+WorkloadResult  76: 32768 op, 1153012900.00 ns, 35.1872 us/op
+WorkloadResult  77: 32768 op, 942969300.00 ns, 28.7771 us/op
+WorkloadResult  78: 32768 op, 993064700.00 ns, 30.3059 us/op
+WorkloadResult  79: 32768 op, 977519500.00 ns, 29.8315 us/op
+WorkloadResult  80: 32768 op, 982223000.00 ns, 29.9751 us/op
+WorkloadResult  81: 32768 op, 951694400.00 ns, 29.0434 us/op
+WorkloadResult  82: 32768 op, 869314200.00 ns, 26.5294 us/op
+WorkloadResult  83: 32768 op, 854365400.00 ns, 26.0732 us/op
+WorkloadResult  84: 32768 op, 940154700.00 ns, 28.6912 us/op
+WorkloadResult  85: 32768 op, 974936200.00 ns, 29.7527 us/op
+WorkloadResult  86: 32768 op, 918302900.00 ns, 28.0244 us/op
+WorkloadResult  87: 32768 op, 897838800.00 ns, 27.3999 us/op
+WorkloadResult  88: 32768 op, 902359500.00 ns, 27.5378 us/op
+WorkloadResult  89: 32768 op, 849366600.00 ns, 25.9206 us/op
+WorkloadResult  90: 32768 op, 1001778700.00 ns, 30.5719 us/op
+WorkloadResult  91: 32768 op, 871967600.00 ns, 26.6103 us/op
+WorkloadResult  92: 32768 op, 878515700.00 ns, 26.8102 us/op
+WorkloadResult  93: 32768 op, 854248400.00 ns, 26.0696 us/op
+WorkloadResult  94: 32768 op, 848964800.00 ns, 25.9083 us/op
+WorkloadResult  95: 32768 op, 879800100.00 ns, 26.8494 us/op
+WorkloadResult  96: 32768 op, 989728800.00 ns, 30.2041 us/op
+// GC:  736 0 0 2309226496 32768
+// Threading:  0 0 32768
+
+// AfterAll
+// Benchmark Process 14148 has exited with code 0.
+
+Mean = 30.352 μs, StdErr = 0.294 μs (0.97%), N = 96, StdDev = 2.881 μs
+Min = 25.908 μs, Q1 = 28.181 μs, Median = 29.665 μs, Q3 = 32.089 μs, Max = 38.442 μs
+IQR = 3.908 μs, LowerFence = 22.318 μs, UpperFence = 37.952 μs
+ConfidenceInterval = [29.353 μs; 31.350 μs] (CI 99.9%), Margin = 0.998 μs (3.29% of Mean)
+Skewness = 0.76, Kurtosis = 2.91, MValue = 2.32
+
+// ** Remained 9 (75,0 %) benchmark(s) to run. Estimated finish 2026-12-03 19:42 (0h 12m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Высокая производительность)
+// **************************
+// Benchmark: DriverSearchBenchmark.BruteForce: DefaultJob [DriversCount=1000]
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet SearchDriver.Benchmarks-DefaultJob-1.dll --anonymousPipes 1436 972 --benchmarkName "SearchDriver.Benchmarks.DriverSearchBenchmark.BruteForce(DriversCount: 1000)" --job Default --benchmarkId 3 in C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\bin\Release\net8.0\SearchDriver.Benchmarks-DefaultJob-1\bin\Release\net8.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 8.0.22 (8.0.22, 8.0.2225.52707), X64 RyuJIT x86-64-v4
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX512 IFMA+VBMI,AVX512 F+BW+CD+DQ+VL,AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 1283100.00 ns, 1.2831 ms/op
+WorkloadJitting  1: 1 op, 1057000.00 ns, 1.0570 ms/op
+
+OverheadJitting  2: 16 op, 406900.00 ns, 25.4313 us/op
+WorkloadJitting  2: 16 op, 2640600.00 ns, 165.0375 us/op
+
+WorkloadPilot    1: 16 op, 1823400.00 ns, 113.9625 us/op
+WorkloadPilot    2: 32 op, 3792300.00 ns, 118.5094 us/op
+WorkloadPilot    3: 64 op, 8003100.00 ns, 125.0484 us/op
+WorkloadPilot    4: 128 op, 15549600.00 ns, 121.4813 us/op
+WorkloadPilot    5: 256 op, 29663100.00 ns, 115.8715 us/op
+WorkloadPilot    6: 512 op, 58235600.00 ns, 113.7414 us/op
+WorkloadPilot    7: 1024 op, 114952300.00 ns, 112.2581 us/op
+WorkloadPilot    8: 2048 op, 74327600.00 ns, 36.2928 us/op
+WorkloadPilot    9: 4096 op, 147239100.00 ns, 35.9470 us/op
+WorkloadPilot   10: 8192 op, 289159500.00 ns, 35.2978 us/op
+WorkloadPilot   11: 16384 op, 588355100.00 ns, 35.9103 us/op
+
+OverheadWarmup   1: 16384 op, 56800.00 ns, 3.4668 ns/op
+OverheadWarmup   2: 16384 op, 76600.00 ns, 4.6753 ns/op
+OverheadWarmup   3: 16384 op, 55400.00 ns, 3.3813 ns/op
+OverheadWarmup   4: 16384 op, 55300.00 ns, 3.3752 ns/op
+OverheadWarmup   5: 16384 op, 70800.00 ns, 4.3213 ns/op
+OverheadWarmup   6: 16384 op, 66600.00 ns, 4.0649 ns/op
+
+OverheadActual   1: 16384 op, 57600.00 ns, 3.5156 ns/op
+OverheadActual   2: 16384 op, 54400.00 ns, 3.3203 ns/op
+OverheadActual   3: 16384 op, 54900.00 ns, 3.3508 ns/op
+OverheadActual   4: 16384 op, 70300.00 ns, 4.2908 ns/op
+OverheadActual   5: 16384 op, 55600.00 ns, 3.3936 ns/op
+OverheadActual   6: 16384 op, 55500.00 ns, 3.3875 ns/op
+OverheadActual   7: 16384 op, 55800.00 ns, 3.4058 ns/op
+OverheadActual   8: 16384 op, 60200.00 ns, 3.6743 ns/op
+OverheadActual   9: 16384 op, 55200.00 ns, 3.3691 ns/op
+OverheadActual  10: 16384 op, 71900.00 ns, 4.3884 ns/op
+OverheadActual  11: 16384 op, 55900.00 ns, 3.4119 ns/op
+OverheadActual  12: 16384 op, 55300.00 ns, 3.3752 ns/op
+OverheadActual  13: 16384 op, 55300.00 ns, 3.3752 ns/op
+OverheadActual  14: 16384 op, 55400.00 ns, 3.3813 ns/op
+OverheadActual  15: 16384 op, 55700.00 ns, 3.3997 ns/op
+
+WorkloadWarmup   1: 16384 op, 585693500.00 ns, 35.7479 us/op
+WorkloadWarmup   2: 16384 op, 568058600.00 ns, 34.6715 us/op
+WorkloadWarmup   3: 16384 op, 613260600.00 ns, 37.4305 us/op
+WorkloadWarmup   4: 16384 op, 565260300.00 ns, 34.5008 us/op
+WorkloadWarmup   5: 16384 op, 568252000.00 ns, 34.6833 us/op
+WorkloadWarmup   6: 16384 op, 571784800.00 ns, 34.8990 us/op
+WorkloadWarmup   7: 16384 op, 570420300.00 ns, 34.8157 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 16384 op, 573320200.00 ns, 34.9927 us/op
+WorkloadActual   2: 16384 op, 573990600.00 ns, 35.0336 us/op
+WorkloadActual   3: 16384 op, 594513900.00 ns, 36.2862 us/op
+WorkloadActual   4: 16384 op, 565539300.00 ns, 34.5178 us/op
+WorkloadActual   5: 16384 op, 611987600.00 ns, 37.3528 us/op
+WorkloadActual   6: 16384 op, 558590600.00 ns, 34.0937 us/op
+WorkloadActual   7: 16384 op, 567023000.00 ns, 34.6083 us/op
+WorkloadActual   8: 16384 op, 583501700.00 ns, 35.6141 us/op
+WorkloadActual   9: 16384 op, 598185800.00 ns, 36.5104 us/op
+WorkloadActual  10: 16384 op, 605403300.00 ns, 36.9509 us/op
+WorkloadActual  11: 16384 op, 746156100.00 ns, 45.5418 us/op
+WorkloadActual  12: 16384 op, 623267000.00 ns, 38.0412 us/op
+WorkloadActual  13: 16384 op, 692708100.00 ns, 42.2795 us/op
+WorkloadActual  14: 16384 op, 641398700.00 ns, 39.1479 us/op
+WorkloadActual  15: 16384 op, 743288600.00 ns, 45.3667 us/op
+Successfully reverted power plan (GUID: 381b4222-f694-41f0-9685-ff5bb260df2e FriendlyName: Сбалансированная)

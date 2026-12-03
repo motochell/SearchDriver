@@ -1,0 +1,14 @@
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\bin\Debug\net8.0\SearchDriver.exe
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\bin\Debug\net8.0\SearchDriver.deps.json
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\bin\Debug\net8.0\SearchDriver.runtimeconfig.json
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\bin\Debug\net8.0\SearchDriver.dll
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\bin\Debug\net8.0\SearchDriver.pdb
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\SearchDriver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\SearchDriver.AssemblyInfoInputs.cache
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\SearchDriver.AssemblyInfo.cs
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\SearchDriver.csproj.CoreCompileInputs.cache
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\SearchDriver.dll
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\refint\SearchDriver.dll
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\SearchDriver.pdb
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\SearchDriver.genruntimeconfig.cache
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Debug\net8.0\ref\SearchDriver.dll
