@@ -12,3 +12,4 @@ C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Release\net8.0
 C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Release\net8.0\SearchDriver.pdb
 C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Release\net8.0\SearchDriver.genruntimeconfig.cache
 C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Release\net8.0\ref\SearchDriver.dll
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver\obj\Release\net8.0\SearchDriver.sourcelink.json

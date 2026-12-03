@@ -54,3 +54,4 @@ C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\obj\Rel
 C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\obj\Release\net8.0\SearchDriver.Benchmarks.pdb
 C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\obj\Release\net8.0\SearchDriver.Benchmarks.genruntimeconfig.cache
 C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\obj\Release\net8.0\ref\SearchDriver.Benchmarks.dll
+C:\Users\Ольга\Desktop\Practic\SearchDriver\SearchDriver.Benchmarks\obj\Release\net8.0\SearchDriver.Benchmarks.sourcelink.json
